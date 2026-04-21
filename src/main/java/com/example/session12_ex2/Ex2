@@ -1,0 +1,18 @@
+Phân tích: Tại sao không cần ghi rõ số phiên bản (version)?
+Trong Spring Boot, chúng ta thường thấy các dependency không có dòng <version>
+(Maven) hoặc số phiên bản phía sau (Gradle). Điều này có được là nhờ:
+
+BOM (Bill of Materials): Spring Boot cung cấp một "danh mục" các thư viện đã
+được kiểm tra tính tương thích với nhau.
+
+Dependency Management Plugin: Khi em dùng plugin io.spring.dependency-management,
+nó sẽ tự động tra cứu phiên bản tối ưu nhất dựa trên phiên bản Spring Boot mà em đang
+dùng (ví dụ bản 3.2.5).
+
+Lợi ích: Tránh tình trạng "Dependency Hell" (xung đột phiên bản giữa các thư viện khiến ứng dụng crash).
+
+Khi chạy xong truy cập vô đường link sau để có thể thấy nó hiển thị
+(Hệ thống quản lý kho thuốc - Đã cấu hình Lombok & Validation.)
+phải bật Enable annotation processing trước thì mới chạy đc bài
+
+http://localhost:8080/pharmacy
